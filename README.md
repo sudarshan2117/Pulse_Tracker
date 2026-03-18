@@ -345,7 +345,7 @@ We welcome contributions! Please follow these steps:
 
 ### 🐛 **Reporting Issues**
 
-Please use the [GitHub Issues](https://github.com/yourusername/ActivityTracker/issues) page to:
+Please use the [GitHub Issues](https://github.com/sudarshan2117/Pulse_Tracker/issues) page to:
 
 - Report bugs
 - Request features
@@ -363,7 +363,7 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 ```
 MIT License
 
-Copyright (c) 2024 ActivityTracker
+Copyright (c) 2025 ActivityTracker
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -386,23 +386,10 @@ copies or substantial portions of the Software.
 - **Inno Setup** - Professional installer
 - **Community** - All contributors and users
 
----
 
-## 📞 Support
-
-- **📧 Email**: support@activitytracker.com
-- **🐛 Issues**: [GitHub Issues](https://github.com/yourusername/ActivityTracker/issues)
-- **📖 Documentation**: [Wiki](https://github.com/yourusername/ActivityTracker/wiki)
-- **💬 Discussions**: [GitHub Discussions](https://github.com/yourusername/ActivityTracker/discussions)
-
----
 
 <div align="center">
 
 **Made with ❤️ for professional activity monitoring**
-
-[![GitHub stars](https://img.shields.io/github/stars/yourusername/ActivityTracker?style=social)](https://github.com/yourusername/ActivityTracker)
-[![GitHub forks](https://img.shields.io/github/forks/yourusername/ActivityTracker?style=social)](https://github.com/yourusername/ActivityTracker)
-[![GitHub issues](https://img.shields.io/github/issues/yourusername/ActivityTracker)](https://github.com/yourusername/ActivityTracker/issues)
 
 </div>
